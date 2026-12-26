@@ -1,5 +1,9 @@
 # nec-core: rules for anyone (human or agent) changing this repo
 
+> **Generated copy for claude.ai. Do not edit here.** Change nec-core in
+> [augustov58/skills](https://github.com/augustov58/skills), then follow [SYNC.md](SYNC.md).
+> `tests/`, `tools/` and `verification/` are only in that repo.
+
 Purpose: NEC lookups and calculations where no table value, section number or multiplier comes
 from model recall. Everything is edition-keyed (currently 2023 only) and carries provenance.
 

@@ -1,5 +1,9 @@
 # nec-core
 
+> **Generated copy for claude.ai. Do not edit here.** Change nec-core in
+> [augustov58/skills](https://github.com/augustov58/skills), then follow [SYNC.md](SYNC.md).
+> `tests/`, `tools/` and `verification/` are only in that repo.
+
 A Claude skill for National Electrical Code (NEC 2023) work. It answers from tables transcribed
 out of the code book and from calculations run in scripts, so that no table value, section number
 or multiplier in an answer comes from the model's memory.
